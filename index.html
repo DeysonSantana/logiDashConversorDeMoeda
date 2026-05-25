@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LogiDash | Conversor de Despesas de Viagem</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="conversor-card">
+        <header>
+            <h2>💱 Conversor de Despesas</h2>
+            <p>Converta seus gastos de viagem em Reais (R$) para moedas internacionais</p>
+        </header>
+
+        <form id="form-conversor">
+            <div class="input-group">
+                <label for="valor-reais">Valor em Reais (R$):</label>
+                <input type="number" id="valor-reais" step="0.01" placeholder="Ex: 1500.00" required>
+            </div>
+
+            <div class="input-group">
+                <label for="moeda-destino">Converter para:</label>
+                <select id="moeda-destino" required>
+                    <option value="USD">Dólar Americano (USD)</option>
+                    <option value="EUR">Euro (EUR)</option>
+                    <option value="GBP">Libra Esterlina (GBP)</option>
+                </select>
+            </div>
+
+            <button type="submit">Calcular Conversão</button>
+        </form>
+
+        <div id="resultado-container" class="resultado hidden">
+            <p>Valor Convertido:</p>
+            <h3 id="valor-convertido">--</h3>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
